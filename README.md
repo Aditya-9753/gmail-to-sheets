@@ -733,9 +733,9 @@ if 'noreply' in row_data[0].lower():  # row_data[0] is sender
 
 ## 📞 Support & Contact
 
-**Repository:** [Your GitHub/GitLab URL]  
-**Submitted By:** [Your Full Name]  
-**Email:** [Your Email]  
+**Repository:** https://github.com/Aditya-9753/gmail-to-sheets
+**Submitted By:** Aditya Tiwari 
+**Email:** adityatiwari2044@gmail.com
 **Date:** January 14, 2026
 
 ---
