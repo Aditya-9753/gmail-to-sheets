@@ -2,7 +2,7 @@
 
 **Automated Email Logging System using Gmail API and Google Sheets API**
 
-> Built by: [Your Full Name Here]  
+> Built by: Aditya Tiwari 
 > Submitted: January 2026  
 > Python 3 | OAuth 2.0 | Gmail API | Google Sheets API
 
