@@ -1,0 +1,62 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.log
+
+# ===============================
+# Virtual Environment
+# ===============================
+venv/
+.env/
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+
+# ===============================
+# Google OAuth / Credentials (VERY IMPORTANT)
+# ===============================
+credentials/credentials.json
+credentials/token.json
+
+# Secrets
+backend/credentials/token.json
+backend/credentials/credentials.json
+
+# ===============================
+# Runtime / Data files
+# ===============================
+data/processed_ids.json
+
+# ===============================
+# FastAPI / Uvicorn
+# ===============================
+*.pid
+*.sock
+
+# ===============================
+# OS / Editor files
+# ===============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ===============================
+# Test / Coverage
+# ===============================
+.coverage
+htmlcov/
+
+# ===============================
+# Build / Distribution
+# ===============================
+build/
+dist/
+*.egg-info/
